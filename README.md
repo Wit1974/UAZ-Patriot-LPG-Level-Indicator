@@ -26,6 +26,7 @@ Version 0.1.6 is the version that stayed on the car. The ESP32-C3 and OTA work c
 
 - **ESP32-C6** using the Arduino-ESP32 board package.
 - **SH1106 128 × 64 I²C OLED** using the U8g2 library.
+- Two DYP-L06 ultrasonic level sensors, mounted externally.
 - Open `sketch_uaz_gbo_v016_test/sketch_uaz_gbo_v016_test.ino` in Arduino IDE. The word `test` is part of the original filename.
 
 The tank geometry and level-to-volume conversion are specific to the author's setup. Do not assume the same readings are accurate on a different tank. In one real-world refill, the gauge estimated 25 L and the pump dispensed 25.7 L. That is one observation, not an accuracy specification.
