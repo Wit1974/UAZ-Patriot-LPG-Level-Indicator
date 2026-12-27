@@ -34,6 +34,9 @@ The tank geometry and level-to-volume conversion are specific to the author's se
 
 In Arduino IDE, search for `****!`. Replace only the four stars with your name and keep the quotation marks. For example, change `"****!"` to `"Alex!"`. The current display labels are in Russian.
 
+## Photos and wiring diagrams
+I plan to add photos of the finished gauge and its installation, along with a wiring diagram, in a future update.
+
 ## Safety
 
 This is an auxiliary indicator, not a factory gauge, overfill protection device, or LPG diagnostic tool. Do not use its readings to decide how much fuel is safe to add. The project does not call for drilling, welding, or modifying the tank or its fittings.
