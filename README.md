@@ -31,6 +31,20 @@ Version 0.1.6 is the version that stayed on the car. The ESP32-C3 and OTA work c
 
 The tank geometry and level-to-volume conversion are specific to the author's setup. Do not assume the same readings are accurate on a different tank. In one real-world refill, the gauge estimated 25 L and the pump dispensed 25.7 L. That is one observation, not an accuracy specification.
 
+## Wiring (ESP32-C6, firmware v0.1.6)
+
+| Connection | ESP32-C6 pin |
+| --- | --- |
+| OLED SDA | GPIO2 |
+| OLED SCL | GPIO22 |
+| Left DYP-L06 data out → ESP RX | GPIO7 |
+| Left DYP-L06 trigger in ← ESP TX | GPIO6 |
+| Right DYP-L06 data out → ESP RX | GPIO1 |
+| Right DYP-L06 trigger in ← ESP TX | GPIO0 |
+| Push button (other terminal to GND) | GPIO3 |
+
+Use a common ground. The two sensors are polled in turn at 115200 baud. Check the supply and UART voltage levels for your exact sensor module before connecting it. Do not feed a 5 V signal directly into an ESP32-C6 GPIO.
+
 ## Customize the startup greeting
 
 In Arduino IDE, search for `****!`. Replace only the four stars with your name and keep the quotation marks. For example, change `"****!"` to `"Alex!"`. The current display labels are in Russian.
