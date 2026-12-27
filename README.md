@@ -25,7 +25,7 @@ Version 0.1.6 is the version that stayed on the car. The ESP32-C3 and OTA work c
 ## Hardware and sketch
 
 - **ESP32-C6** using the Arduino-ESP32 board package.
-- **SH1106 128 × 64 I²C OLED** 1.3" using the U8g2 library.
+- **SH1106 128 × 64 I²C OLED 1.3"**  using the U8g2 library.
 - Two DYP-L06 ultrasonic level sensors, mounted externally.
 - Open `sketch_uaz_gbo_v016_test/sketch_uaz_gbo_v016_test.ino` in Arduino IDE. The word `test` is part of the original filename.
 
