@@ -30,6 +30,90 @@ Version 0.1.6 is the version that stayed on the car. The ESP32-C3 and OTA work c
 - Open `sketch_uaz_gbo_v016_test/sketch_uaz_gbo_v016_test.ino` in Arduino IDE. The word `test` is part of the original filename.
 
 The tank geometry and level-to-volume conversion are specific to the author's setup. Do not assume the same readings are accurate on a different tank. In one real-world refill, the gauge estimated 25 L and the pump dispensed 25.7 L. That is one observation, not an accuracy specification.
+## Ultrasonic Sensor Installation (DYP-L06)
+
+Proper acoustic coupling between the ultrasonic sensor and the
+LPG tank is essential for stable and reliable measurements.
+
+The following installation method was developed through
+practical experimentation and real-world vehicle operation.
+
+### 1. Sensor positioning
+
+Each sensor is mounted externally on the bottom of its
+respective LPG tank.
+
+- Longitudinally — at the midpoint of the tank length.
+- Transversely — at the lowest point of the tank circumference.
+
+**A simple practical trick:**
+
+Wet the tank surface generously with water and observe where
+the water droplets detach from the bottom of the tank.
+
+At the longitudinal midpoint, this provides a useful reference
+for locating the lowest point of the tank.
+
+### 2. Surface preparation
+
+In my installation, I used the following procedure:
+
+- Removed the paint from the sensor contact area using
+  P320 sandpaper.
+- Cleaned the surface thoroughly.
+- Degreased the contact area.
+- Allowed the surface to dry completely.
+
+Always observe the tank manufacturer's requirements regarding
+surface preparation and corrosion protection.
+
+### 3. Sensor bonding
+
+After experimenting with different adhesives and silicone
+sealants, I chose polyurethane automotive windshield adhesive.
+
+The specific brand is not important to my installation method.
+
+The main objective is to achieve continuous acoustic contact
+between the sensor and the metal surface without trapped
+air bubbles.
+
+A temporary cable tie can be used to maintain gentle pressure
+while the adhesive cures.
+
+Allow the adhesive to cure according to the manufacturer's
+instructions.
+
+### 4. Protective housing
+
+Each sensor is protected by a custom 3D-printed housing
+made from flexible TPU 95A.
+
+The housing provides additional mechanical protection against
+road debris, stones and other external impacts.
+
+**Important:** Remove the temporary cable tie before installing
+the protective housing.
+
+The protective housing is bonded to the tank using the same
+polyurethane windshield adhesive.
+
+### 5. Real-world operating conditions
+
+The installation has been tested during more than 3.5 months
+of daily vehicle operation under various environmental
+and road conditions.
+
+| Parameter | Observed conditions |
+|-----------|---------------------|
+| Minimum ambient temperature | Approx. -20 °C |
+| Maximum ambient temperature | Approx. +35 °C |
+| Road vibrations | Normal daily driving |
+| Sensor adhesion | No detachment observed |
+| Sensor operation | Maintained throughout the observed temperature range |
+
+These temperatures reflect actual operating experience
+rather than laboratory testing or guaranteed operating limits.
 
 ## Wiring (ESP32-C6, firmware v0.1.6)
 
