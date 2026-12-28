@@ -1,4 +1,4 @@
-# Lucky Seven: LPG Level Indicator for the UAZ Patriot («Газомер ГБО для УАЗ Патриот»)
+# UAZ Patriot LPG Level Indicator («Газомер ГБО для УАЗ Патриот») | Lucky Seven
 
 Прошивка и экран прибора на русском. Вопросы по проекту можно задавать по-русски.
 
