@@ -12,7 +12,11 @@ I'm not a programmer by trade. I built this gauge for my own Patriot and tested 
 
 The four LEDs on my LPG switch told me very little about how much fuel was left. I wanted a useful estimate in litres for the two tanks in my Patriot. The first breakthrough came in the kitchen: I held a DYP-L06 ultrasonic sensor against the bottom of a pot of water and watched the raw bytes in the Arduino serial monitor as the water moved. That showed me which bytes represented distance.
 
-Then came about three months of building, road testing and revising the firmware. Bumps could make the readings jump or disappear. I tried different ways to filter them and settled on a baseline that limits sudden upward jumps and holds the last valid reading through temporary interruptions. My son designed protective housings for the sensors in KOMPAS-3D, and we printed them in flexible TPU.
+The hardest part of the next three months was getting reliable readings on rough roads. When the liquid LPG sloshed around in the tanks, the readings could jump or disappear altogether. I called it the “soda effect.” Foam may have formed on the surface of the liquid LPG, but I couldn’t verify it. These dropouts were the main reason I kept reworking the firmware.
+
+In v0.1.6, the filter limits sudden upward jumps. If a sensor stops returning valid readings, the firmware keeps polling it and holds its last filtered level for up to 3 minutes and 30 seconds from the last valid reading. After that, the sensor is left out of the level calculation until it returns a valid reading again.
+
+My son designed protective housings for the sensors in KOMPAS-3D, and we printed them in flexible TPU.
 
 Version 0.1.6 is the version that stayed on the car. The ESP32-C3 and OTA work came later and is not part of this release.
 
