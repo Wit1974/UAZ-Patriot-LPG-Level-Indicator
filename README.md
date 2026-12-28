@@ -16,7 +16,7 @@ The hardest part of the next three months was getting reliable readings on rough
 
 In v0.1.6, the filter limits sudden upward jumps. If a sensor stops returning valid readings, the firmware keeps polling it and holds its last filtered level for up to 3 minutes and 30 seconds from the last valid reading. After that, the sensor is left out of the level calculation until it returns a valid reading again.
 
-My son designed protective housings for the sensors in KOMPAS-3D, and we printed them in flexible TPU.
+My son designed protective housings for the sensors in KOMPAS-3D, and we printed them in flexible TPU-95А.
 
 Version 0.1.6 is the version that stayed on the car. The ESP32-C3 and OTA work came later and is not part of this release.
 
