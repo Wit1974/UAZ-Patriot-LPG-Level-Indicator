@@ -10,7 +10,7 @@ I'm not a programmer by trade. I built this gauge for my own Patriot and tested 
 
 ## How it started
 
-The four LEDs on my LPG switch told me very little about how much fuel was left. I wanted a useful estimate in litres for the two tanks in my Patriot. The first breakthrough came in the kitchen: I held a DYP-L06 ultrasonic sensor against the bottom of a pot of water and watched the raw bytes in the Arduino serial monitor as the water moved. That showed me which bytes represented distance.
+The four LEDs on my LPG switch told me very little about how much fuel was left. I wanted a useful estimate in litres for the two tanks in my Patriot. The first breakthrough came in the kitchen: I held a DYP-L06 UART Auto ultrasonic sensor against the bottom of a pot of water and watched the raw bytes in the Arduino serial monitor as the water moved. That showed me which bytes represented distance.
 
 The hardest part of the next three months was getting reliable readings on rough roads. When the liquid LPG sloshed around in the tanks, the readings could jump or disappear altogether. I called it the “soda effect.” Foam may have formed on the surface of the liquid LPG, but I couldn’t verify it. These dropouts were the main reason I kept reworking the firmware.
 
@@ -30,7 +30,7 @@ Version 0.1.6 is the version that stayed on the car. The ESP32-C3 and OTA work c
 
 - **ESP32-C6** using the Arduino-ESP32 board package.
 - **SH1106 128 × 64 I²C OLED 1.3"**  using the U8g2 library.
-- Two DYP-L06 ultrasonic level sensors, mounted externally.
+- Two DYP-L06 UART Auto ultrasonic level sensors, mounted externally.
 - Open `sketch_uaz_gbo_v016_test/sketch_uaz_gbo_v016_test.ino` in Arduino IDE. The word `test` is part of the original filename.
 
 The tank geometry and level-to-volume conversion are specific to the author's setup. Do not assume the same readings are accurate on a different tank. In one real-world refill, the gauge estimated 25 L and the pump dispensed 25.7 L. That is one observation, not an accuracy specification.
